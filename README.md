@@ -1,71 +1,56 @@
-# DreamPsi — AI Pendamping Refleksi Berbasis Ilmu Psikologi
+# DreamPsi
 
-**DreamPsi** adalah aplikasi web mandiri (*Progressive Web App* / PWA) berbahasa Indonesia yang dirancang sebagai pendamping refleksi psikologis harian—terutama untuk menenangkan pikiran sebelum tidur (*Bedtime Sanctuary*) maupun meninjau pola emosi di siang hari (*Sunlit Sanctuary*).
+DreamPsi adalah aplikasi web mandiri berbasis PWA dalam bahasa Indonesia untuk pendampingan refleksi psikologis harian. Aplikasi ini menghadirkan ruang refleksi malam untuk menenangkan pikiran menjelang tidur (*Bedtime Sanctuary*) serta ruang tinjauan pola emosi pada siang hari (*Sunlit Sanctuary*).
 
-Sistem ini memadukan percakapan yang hangat, natural, dan tidak kaku dengan kerangka ilmu psikologi berbasis bukti (*evidence-based practice*): **CBT** ringan, **ACT**, **Motivational Interviewing (MI)**, **SFBT**, *bedtime cognitive offloading* (Scullin et al., 2018), *constructive worry* (Carney & Waters, 2006), serta *Three Good Things* (Seligman et al., 2005). Seluruh data sensitif pengguna disimpan lokal secara terenkripsi per-kolom menggunakan **AES-256-GCM**.
+Alur percakapan dan refleksinya mengacu pada kerangka psikologi berbasis bukti, termasuk CBT ringan, ACT, Motivational Interviewing (MI), SFBT, *bedtime cognitive offloading* (Scullin et al., 2018), *constructive worry* (Carney & Waters, 2006), serta *Three Good Things* (Seligman et al., 2005). Seluruh data sensitif pengguna disimpan secara lokal dengan enkripsi per kolom menggunakan `AES-256-GCM`.
 
-> **Transparansi & Batasan Klinis:** DreamPsi adalah pendamping refleksi berbasis AI, **bukan** psikolog klinis berizin (sesuai UU No. 23 Tahun 2022 & Kode Etik HIMPSI), tidak memberikan diagnosis medis, dan tidak memberikan saran obat. Untuk kondisi krisis atau darurat di Indonesia, hubungi **Kemenkes Healing 119 (`119 ext. 8`)**, situs [healing119.id](https://www.healing119.id/), atau layanan darurat medis/IGD (`119`).
+> **Batasan klinis dan layanan darurat:** DreamPsi adalah pendamping refleksi berbasis AI, bukan psikolog klinis berizin menurut UU No. 23 Tahun 2022 dan Kode Etik HIMPSI. Sistem ini tidak memberikan diagnosis medis maupun saran obat. Jika Anda menghadapi kondisi krisis atau darurat di Indonesia, hubungi Kemenkes Healing 119 pada `119 ext. 8`, kunjungi [healing119.id](https://www.healing119.id/), atau akses layanan IGD melalui `119`.
 
----
+## Gambaran fitur
 
-## Daftar Isi
+### Tiga persona pendamping
 
-- [Fitur Utama](#fitur-utama)
-- [Arsitektur Sistem](#arsitektur-sistem)
-- [Keamanan, Privasi & Etika (UU PDP)](#keamanan-privasi--etika-uu-pdp)
-- [Teknologi yang Digunakan](#teknologi-yang-digunakan)
-- [Instalasi & Menjalankan Secara Lokal](#instalasi--menjalankan-secara-lokal)
-- [Konfigurasi Koneksi AI & Variabel Lingkungan](#konfigurasi-koneksi-ai--variabel-lingkungan)
-- [Halaman Aplikasi & Ringkasan API](#halaman-aplikasi--ringkasan-api)
-- [Struktur Proyek & Dokumentasi Terkait](#struktur-proyek--dokumentasi-terkait)
-- [Pengujian & Validasi](#pengujian--validasi)
+Pengguna dapat memilih satu dari tiga persona pendamping secara langsung di layar utama sesuai kenyamanan komunikasi mereka.
 
----
+| Persona | Mode | Karakter komunikasi |
+| :--- | :--- | :--- |
+| Lara | `friend` (bawaan) | Teman dekat sebaya yang akrab, santai, dan setara. |
+| Nirmala | `partner` | Pasangan perempuan yang hangat dan suportif, disertai pagar etis untuk mencegah ketergantungan emosional. |
+| Baskara | `elder` | Sosok lebih tua yang tenang, sabar, dan membumi tanpa nada menggurui. |
 
-## Fitur Utama
+### Percakapan reflektif siklus R-E-N
 
-1. **3 Persona Pendamping (Pemilih Eksklusif di Layar Utama)**
-   - **Lara** (`friend`, *default*) — teman dekat sebaya yang akrab, santai, setara, dan enak diajak bercerita.
-   - **Nirmala** (`partner`) — pasangan perempuan yang hangat, lembut, dan suportif dengan pagar etis anti-ketergantungan.
-   - **Baskara** (`elder`) — sosok lebih tua yang teduh, dewasa, sabar, dan memberi sudut pandang jernih tanpa menggurui.
+Setiap giliran balasan mengikuti siklus R-E-N (refleksi emosi, bantuan berpikir berfriksi rendah, dan satu pertanyaan lanjutan yang spesifik serta bervariasi). Sistem memilih modalitas percakapan secara adaptif sesuai konteks pesan, mulai dari `rapport_warmup`, `low_friction_scaffolding`, `mi_oars`, `cbt_reframe`, `socratic_discovery`, `act_defusion`, `sfbt_scaling`, `bedtime_offload`, `constructive_worry`, hingga `wind_down`. Gaya bahasanya dijaga tetap natural agar terhindar dari klise motivator, pertanyaan bertumpuk, dan kecenderungan asal menyetujui pengguna (*sycophancy*).
 
-2. **Percakapan Reflektif Siklus R-E-N & Gaya Bahasa Natural**
-   - Mengikuti alur **Reflect -> Empathic Scaffolding -> Nudge**: mencerminkan sinyal emosi/kata pengguna terlebih dahulu, memberi bantuan berpikir berfriksi rendah bila pengguna lelah, lalu menutup dengan tepat **1 pertanyaan balik yang spesifik dan bervariasi**.
-   - Memilih modalitas secara adaptif (`rapport_warmup`, `low_friction_scaffolding`, `mi_oars`, `cbt_reframe`, `socratic_discovery`, `act_defusion`, `sfbt_scaling`, `bedtime_offload`, `constructive_worry`, `wind_down`).
-   - Didesain bebas pola kaku AI (menghindari klise motivator, daftar interogatif bertumpuk, dan *sycophancy*).
+### Refleksi cepat 30 detik dan Rak Besok
 
-3. **Check-in Cepat 30 Detik & Ritual "Taruh di Rak Besok"**
-   - **Pad Sentuh 4 Kuadran Emosi:** *Penuh & Gelisah*, *Lega & Hangat*, *Lelah & Berat*, dan *Lelah & Tenang*, dilengkapi tingkat kesiapan tidur serta catatan opsional *1 Hal Baik Hari Ini*.
-   - **Rak Besok (*Bedtime Cognitive Offloading*):** panel khusus untuk menitipkan 1–3 rencana atau urusan esok hari agar kepala lebih lega menjelang tidur.
+Pengguna yang sedang lelah dapat mengisi refleksi cepat melalui pad sentuh empat kuadran emosi (*Penuh & Gelisah*, *Lega & Hangat*, *Lelah & Berat*, dan *Lelah & Tenang*), indikator kesiapan tidur, serta catatan opsional *1 Hal Baik Hari Ini*. Tersedia pula panel *Taruh di Rak Besok* untuk menitipkan 1 hingga 3 rencana keesokan hari agar pikiran lebih ringan sebelum tidur.
 
-4. **Pustaka Buku Lipat 3D (`/science`) & Anti-Halusinasi Sitasi**
-   - Menyajikan **38 rujukan ilmiah terkurasi** (*Golden Evidence KB*) lengkap dengan PMID/DOI, ringkasan Bahasa Indonesia ramah awam, serta catatan batasan studi.
-   - Mendukung pencarian langsung (*live lookup*) ke **NCBI PubMed E-utilities API** dan panel *"Mengapa ini membantu"* di setiap sesi percakapan.
+### Pustaka Buku Lipat 3D dan verifikasi rujukan
 
-5. **Peta Pola Mingguan (`/insights`), Formulasi Kasus & Cermin Refleksi Mandiri**
-   - **Wawasan Mingguan:** kurva Bézier 7 hari dan narasi reflektif hangat tanpa angka *streak shaming*.
-   - **Peta Pola Saya (*Collaborative Case Formulation*):** ekstraksi otomatis pemicu stres berulang, pola pikir, faktor pelindung, dan nilai diri (*ACT values*) saat sesi ditutup—dapat disunting dan dikonfirmasi langsung oleh pengguna.
-   - **Asesmen Mandiri Non-Diagnostik (PHQ-9 & GAD-7):** disertai disclaimer non-diagnostik dan pengaman mutlak apabila PHQ-9 Butir 9 terisi (> 0).
+Halaman `/science` menampilkan antarmuka buku interaktif berisi 38 rujukan ilmiah terkurasi dalam Golden Evidence KB lengkap dengan PMID, DOI, ringkasan bahasa Indonesia, dan batasan studi. Sistem juga mendukung pencarian langsung ke NCBI PubMed E-utilities API serta laci *"Mengapa ini membantu"* di setiap sesi percakapan.
 
-6. **Atmosfer Hidup Siang & Malam (WCAG AA) + PWA Proaktif**
-   - Otomatis beradaptasi menurut waktu lokal (`06:00–17:59` **Siang / Sunlit Sanctuary**, `18:00–05:59` **Malam / Twilight Sanctuary**) dengan sakelar manual `Auto / Siang / Malam` dan kepatuhan penuh terhadap `prefers-reduced-motion`.
-   - Penjadwal latar belakang (*APScheduler*) dan **Web Push Notification (VAPID)** 1x/hari sesuai jam tidur pilihan pengguna, lengkap dengan *guilt-free backoff* bila pengguna melewatkan beberapa hari.
+### Peta pola mingguan, formulasi kasus, dan asesmen mandiri
 
----
+Halaman `/insights` merangkum catatan tujuh hari terakhir melalui kurva Bézier dan narasi mingguan tanpa tekanan angka *streak*. Saat sesi ditutup, sistem menyusun draf *Peta Pola Saya* (pemicu stres berulang, pola pikir, faktor pelindung, dan nilai diri ACT) yang dapat disunting dan dikonfirmasi pengguna. Halaman ini juga menyediakan instrumen refleksi mandiri nondiagnostik PHQ-9 dan GAD-7 dengan pengaman mutlak: skor PHQ-9 butir 9 di atas nol langsung memunculkan kartu krisis `119`.
 
-## Arsitektur Sistem
+### Atmosfer siang dan malam serta notifikasi proaktif
+
+Tampilan aplikasi menyesuaikan waktu lokal secara otomatis, yaitu *Sunlit Sanctuary* pada pukul 06.00 hingga 17.59 dan *Twilight Sanctuary* pada pukul 18.00 hingga 05.59, dengan sakelar manual `Auto`, `Siang`, dan `Malam`. Palet warna memenuhi kontras WCAG AA dan seluruh animasi berhenti penuh saat `prefers-reduced-motion` aktif. Penjadwal latar belakang APScheduler mengirim pengingat Web Push VAPID satu kali sehari sesuai jam tidur pilihan pengguna, dan menawarkan jeda pengingat otomatis apabila beberapa hari terlewati.
+
+## Arsitektur sistem
 
 ```mermaid
 flowchart TB
     Web["Frontend Web & PWA (Next.js 16, React 19, Tailwind CSS 4)"]
-    Web <-->|"REST JSON API (localhost:3000 - 127.0.0.1:8000)"| Router
+    Web <-->|"REST JSON API"| Router
 
     subgraph API["Backend FastAPI (apps/api)"]
         Router["FastAPI REST Routers (/api/*)"]
-        GatePre["Safety Gate Pre-Screen (C-SSRS Level 0/1/2)"]
-        Companion["Multi-Agent Pipeline (Companion, Personas, Summarizer, Reviewer)"]
-        LLM["Modular LLM Router (Antigravity SDK / OpenAI-Compatible / Fallback)"]
-        GatePost["Post-Audit & Evidence Verifier"]
+        GatePre["Safety Gate Penyaringan Awal (C-SSRS Level 0/1/2)"]
+        Companion["Orkestrasi Agen (Companion, Personas, Summarizer, Reviewer)"]
+        LLM["Router LLM Modular (Antigravity SDK / Kompatibel OpenAI / Fallback)"]
+        GatePost["Audit Keluaran & Verifikasi Rujukan"]
         Sched["APScheduler + Web Push VAPID"]
         Cipher["FieldCipher (AES-256-GCM + HKDF-SHA256)"]
     end
@@ -83,59 +68,53 @@ flowchart TB
     GatePost <--> PubMed["Live NCBI PubMed E-utilities API"]
 ```
 
-### Alur Pemrosesan Pesan (`POST /api/chat`)
+### Alur pemrosesan pesan
 
-1. **Pre-Screen Safety Gate:** Pesan pengguna diperiksa menggunakan aturan C-SSRS terstruktur (Bahasa Indonesia & Inggris) untuk mengklasifikasikan `risk_level` (`0` normal, `1` distres tinggi, `2` krisis akut).
-2. **Eskalasi Deterministik:** Jika terdeteksi `risk_level = 2`, sistem **melewati LLM sepenuhnya** dan langsung mengembalikan pesan aman beserta `CrisisCard` resmi Kemenkes Healing 119 (`119 ext. 8`).
-3. **Pemilihan Modalitas & Konteks Persona:** Jika aman (`0`/`1`), sistem memilih modalitas percakapan, menyuntikkan suara persona aktif (**Lara / Nirmala / Baskara**), memori episodik terenkripsi, dan riwayat percakapan terakhir.
-4. **LLM Router Modular:** Permintaan dikirim ke **Antigravity SDK** (mode aman tanpa tool), endpoint **OpenAI-Compatible**, atau otomatis beralih ke **Fallback Terstruktur Lokal** apabila kredensial LLM belum diisi/tidak tersedia.
-5. **Post-Audit & Verifikasi Sitasi:** Keluaran model disaring untuk memblokir klaim diagnosis medis, saran dosis/obat, kalimat ketergantungan emosional (*sycophancy*), serta URL/DOI/PMID mentah yang tidak terverifikasi. Referensi resmi dilampirkan dari *Golden Evidence KB* sebelum disimpan terenkripsi ke SQLite.
+Permintaan pada endpoint `POST /api/chat` melewati lima tahap berurutan:
 
----
+1. Safety Gate menjalankan penyaringan awal berbasis struktur C-SSRS (bahasa Indonesia dan Inggris) untuk menetapkan tingkat risiko `0` (normal), `1` (distres tinggi), atau `2` (krisis akut).
+2. Pada tingkat risiko `2`, sistem melewati model bahasa sepenuhnya dan mengembalikan respons aman beserta `CrisisCard` resmi Kemenkes Healing 119 (`119 ext. 8`).
+3. Pada tingkat risiko `0` atau `1`, sistem memilih modalitas percakapan serta menyertakan karakter persona aktif, memori episodik terenkripsi, dan riwayat obrolan terbaru.
+4. Router LLM meneruskan permintaan ke `google-antigravity` SDK, endpoint kompatibel OpenAI, atau beralih ke fallback terstruktur lokal apabila kredensial model belum dikonfigurasi.
+5. Audit keluaran memblokir klaim diagnosis medis, saran obat, kalimat ketergantungan emosional, serta tautan atau pengenal sitasi yang belum terverifikasi, lalu melampirkan rujukan valid dari Golden Evidence KB sebelum menyimpan seluruh pesan secara terenkripsi ke SQLite.
 
-## Keamanan, Privasi & Etika (UU PDP)
+## Keamanan, privasi, dan kepatuhan UU PDP
 
-DreamPsi dirancang dengan mengacu pada prinsip perlindungan data pribadi (**UU PDP No. 27 Tahun 2022**):
+Rancangan penyimpanan dan pengiriman data di DreamPsi mengacu pada prinsip perlindungan data pribadi dalam UU PDP No. 27 Tahun 2022.
 
-- **Enkripsi At-Rest AES-256-GCM:** Seluruh kolom sensitif—pesan chat, check-in harian, item Rak Besok, memori episodik, formulasi kasus, skor/jawaban asesmen, email pengingat, subscription Web Push, dan API key LLM—dienkripsi menggunakan `AESGCM` dengan penurunan kunci `HKDF-SHA256` dari master key lokal 256-bit (`data/.master.key` atau `DREAMPSI_MASTER_KEY`).
-- **Notifikasi Layar Kunci Netral Privasi:** Payload Web Push hanya menampilkan sapaan netral atas nama persona aktif tanpa kata klinis, tanpa cuplikan curhatan, dan tanpa menyebut nama asli pengguna.
-- **Hak Ekspor & Hapus Permanen:** Pengguna dapat mengunduh seluruh datanya kapan saja dalam format **JSON** maupun **Markdown** (ringkasan refleksi terstruktur yang siap dibawa ke konsultasi psikolog manusia) melalui `GET /api/privacy/export`, atau menghapus seluruh data lokal secara permanen melalui `DELETE /api/privacy/purge`.
-- **Mode Aman Tanpa Tool:** Integrasi default `google-antigravity` dikonfigurasi dengan `BuiltinTools.none()`, `AgentBehavior.MINIMAL`, dan `policy.deny_all()` sehingga model tidak memiliki akses eksekusi tool sistem.
+| Aspek | Implementasi |
+| :--- | :--- |
+| Enkripsi penyimpanan lokal | `FieldCipher` mengenkripsi pesan chat, catatan harian, item Rak Besok, memori episodik, formulasi kasus, hasil asesmen, email pengingat, langganan Web Push, dan kunci API LLM dengan `AES-256-GCM` serta derivasi `HKDF-SHA256` dari kunci 256 bit di `data/.master.key` atau `DREAMPSI_MASTER_KEY`. |
+| Privasi layar kunci | Muatan notifikasi Web Push hanya berisi sapaan netral atas nama persona aktif tanpa istilah klinis, cuplikan percakapan, atau nama asli pengguna. |
+| Hak subjek data | Endpoint `GET /api/privacy/export` mengunduh seluruh data dalam format JSON atau ringkasan Markdown untuk konsultasi psikolog, sedangkan `DELETE /api/privacy/purge` menghapus permanen seluruh data lokal. |
+| Isolasi eksekusi AI | Integrasi bawaan `google-antigravity` memakai `BuiltinTools.none()`, `AgentBehavior.MINIMAL`, dan `policy.deny_all()` sehingga model tidak memiliki akses eksekusi alat sistem. |
 
----
-
-## Teknologi yang Digunakan
+## Teknologi yang digunakan
 
 | Lapisan | Teknologi |
 | :--- | :--- |
-| **Frontend Web & PWA** | Next.js 16.5, React 19.3, TypeScript 5, Tailwind CSS 4, `lucide-react`, Service Worker & Web Manifest |
-| **Backend API** | Python 3.11+ (diuji di Python 3.14), FastAPI, Uvicorn, SQLAlchemy 2, Pydantic Settings |
-| **AI / LLM** | `google-antigravity` SDK (default), Adapter `openai_compatible` (via `httpx`), Fallback Terstruktur Lokal |
-| **Keamanan & Enkripsi** | `cryptography` (AES-256-GCM + HKDF-SHA256), Safety Gate C-SSRS & Post-Audit |
-| **Scheduler & Push** | APScheduler (`AsyncIOScheduler`), `pywebpush`, `py-vapid` |
-| **Basis Data** | SQLite lokal terenkripsi (`data/dreampsi.db`, otomatis membaca `data/nania.db` jika ada untuk kompatibilitas), mendukung PostgreSQL lewat `DATABASE_URL` |
-| **Pengujian** | `pytest`, TypeScript (`tsc --noEmit`), ESLint |
+| Frontend web dan PWA | Next.js 16.5, React 19.3, TypeScript 5, Tailwind CSS 4, `lucide-react`, Service Worker, Web App Manifest |
+| Backend API | Python 3.11+ (diuji pada Python 3.14), FastAPI, Uvicorn, SQLAlchemy 2, Pydantic Settings |
+| Layanan AI dan LLM | `google-antigravity` SDK (bawaan), adapter `openai_compatible` melalui `httpx`, fallback terstruktur lokal |
+| Keamanan dan kriptografi | `cryptography` (`AES-256-GCM` dan `HKDF-SHA256`), Safety Gate C-SSRS, audit keluaran |
+| Penjadwalan dan notifikasi | APScheduler (`AsyncIOScheduler`), `pywebpush`, `py-vapid` |
+| Basis data | SQLite lokal terenkripsi (`data/dreampsi.db`, kompatibel membaca `data/nania.db` bila tersedia) serta opsi PostgreSQL melalui `DATABASE_URL` |
+| Pengujian dan kualitas kode | `pytest`, TypeScript (`tsc --noEmit`), ESLint |
 
----
+## Instalasi dan menjalankan secara lokal
 
-## Instalasi & Menjalankan Secara Lokal
+Pastikan sistem Anda memiliki Python 3.11 atau lebih baru (diuji pada Python 3.14), Node.js 20+, npm, dan Git.
 
-### Prasyarat
-
-- **Python** 3.11 atau lebih baru (diuji dengan Python 3.14)
-- **Node.js** 20+ dan **npm**
-- **Git**
-
-### 1. Kloning Repositori
+### 1. Kloning repositori
 
 ```bash
 git clone https://github.com/Owlkaj/DreamAiPsi.git
 cd DreamAiPsi
 ```
 
-### 2. Setup Backend (`apps/api`)
+### 2. Pengaturan backend
 
-**Windows (PowerShell):**
+Pada Windows (PowerShell):
 
 ```powershell
 Set-Location apps\api
@@ -144,7 +123,7 @@ python -m venv .venv
 Copy-Item .env.example .env
 ```
 
-**macOS / Linux:**
+Pada macOS atau Linux:
 
 ```bash
 cd apps/api
@@ -153,7 +132,7 @@ python3 -m venv .venv
 cp .env.example .env
 ```
 
-### 3. Setup Frontend (`apps/web`)
+### 3. Pengaturan frontend
 
 ```bash
 cd apps/web
@@ -161,162 +140,152 @@ npm install
 npm run build
 ```
 
-> **Catatan:** `npm run build` diperlukan sebelum memakai skrip peluncur produksi lokal `start-dreampsi.ps1` di Windows.
+Perintah `npm run build` diperlukan apabila Anda menjalankan aplikasi di Windows menggunakan skrip `start-dreampsi.ps1`.
 
-### 4. Menjalankan Aplikasi
+### 4. Menjalankan aplikasi
 
-#### Opsi A — Skrip Cepat Windows (Satu Perintah)
+#### Skrip cepat Windows
 
-Dari root repositori (`DreamAiPsi`):
+Jalankan perintah berikut dari direktori root proyek untuk menyalakan backend di `http://127.0.0.1:8000` (health check pada `/api/health`) serta frontend di `http://localhost:3000` dan membukanya otomatis di peramban:
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File .\start-dreampsi.ps1
 ```
 
-Skrip ini otomatis menyalakan:
-- **Backend FastAPI** di `http://127.0.0.1:8000` (health check: `http://127.0.0.1:8000/api/health`)
-- **Frontend Web + PWA** di `http://localhost:3000` (otomatis terbuka di browser)
+Tekan `Enter` di jendela PowerShell untuk menghentikan kedua server.
 
-Tekan `Enter` di jendela PowerShell untuk menghentikan kedua server dengan bersih.
+#### Mode pengembangan manual
 
-#### Opsi B — Menjalankan Manual (Mode Pengembangan / Lintas OS)
+Buka dua terminal terpisah pada sistem operasi apa pun:
 
-Buka dua terminal terpisah:
+1. Jalankan backend FastAPI di `apps/api`:
 
-- **Terminal 1 (Backend):**
-  ```bash
-  cd apps/api
-  # Windows: .\.venv\Scripts\python.exe -m uvicorn app.main:app --reload --host 127.0.0.1 --port 8000
-  .venv/bin/python -m uvicorn app.main:app --reload --host 127.0.0.1 --port 8000
-  ```
-- **Terminal 2 (Frontend):**
-  ```bash
-  cd apps/web
-  npm run dev
-  ```
+   ```bash
+   cd apps/api
+   # Windows: .\.venv\Scripts\python.exe -m uvicorn app.main:app --reload --host 127.0.0.1 --port 8000
+   .venv/bin/python -m uvicorn app.main:app --reload --host 127.0.0.1 --port 8000
+   ```
 
----
+2. Jalankan server pengembangan Next.js di `apps/web`:
 
-## Konfigurasi Koneksi AI & Variabel Lingkungan
+   ```bash
+   cd apps/web
+   npm run dev
+   ```
 
-DreamPsi mendukung tiga mode operasi AI:
+## Konfigurasi AI dan variabel lingkungan
 
-1. **Mode Antigravity SDK (`LLM_MODE=antigravity`, default)**
-   Buka halaman **Pengaturan (`/settings`)** di aplikasi web lalu masukkan **Gemini API Key**, atau isi `GEMINI_API_KEY` (atau variabel Vertex AI `GOOGLE_CLOUD_PROJECT` dan `GOOGLE_CLOUD_LOCATION`) di `apps/api/.env`.
-2. **Mode OpenAI-Compatible Endpoint (`LLM_MODE=openai_compatible`)**
-   Ubah mode menjadi `openai_compatible` melalui halaman **Pengaturan (`/settings`)** atau `apps/api/.env`, lalu isi `LLM_BASE_URL` (misalnya Ollama lokal, OpenRouter, vLLM, atau gateway lokal), `LLM_MODEL`, dan `LLM_API_KEY` bila diperlukan.
-3. **Mode Fallback Terstruktur Lokal (Tanpa API Key)**
-   Jika belum ada API key atau endpoint LLM yang terhubung, DreamPsi tetap dapat digunakan penuh dengan respons fallback terstruktur berbasis siklus R-E-N.
+DreamPsi mendukung tiga mode operasi AI yang dapat dipilih melalui halaman Pengaturan (`/settings`) atau berkas `apps/api/.env`:
 
-### Variabel Lingkungan Utama (`apps/api/.env`)
+1. Mode Antigravity SDK (`LLM_MODE=antigravity`, bawaan). Isi kunci Gemini API pada halaman `/settings`, atau tetapkan `GEMINI_API_KEY` (atau variabel Vertex AI `GOOGLE_CLOUD_PROJECT` dan `GOOGLE_CLOUD_LOCATION`) pada `apps/api/.env`.
+2. Mode endpoint kompatibel OpenAI (`LLM_MODE=openai_compatible`). Atur `LLM_BASE_URL` (misalnya Ollama lokal, OpenRouter, vLLM, atau gateway lokal), `LLM_MODEL`, dan `LLM_API_KEY` bila diperlukan.
+3. Mode fallback terstruktur lokal. Jika kunci API atau endpoint belum tersedia, seluruh alur aplikasi tetap berjalan menggunakan respons terstruktur berbasis siklus R-E-N.
 
-Lihat templat lengkap di [`apps/api/.env.example`](apps/api/.env.example).
+### Variabel lingkungan utama
 
-| Variabel | Default | Keterangan |
+Templat konfigurasi lengkap tersedia pada [`apps/api/.env.example`](apps/api/.env.example).
+
+| Variabel | Bawaan | Keterangan |
 | :--- | :--- | :--- |
-| `DREAMPSI_HOST` / `DREAMPSI_PORT` | `127.0.0.1` / `8000` | Host dan port backend FastAPI |
-| `DREAMPSI_DATA_DIR` | `./data` (root proyek) | Direktori penyimpanan DB, `.master.key`, dan `.vapid_keys.json` |
-| `DREAMPSI_MASTER_KEY` | *(auto-generate)* | Kunci AES-256-GCM (hex 64 karakter atau base64 32-byte); otomatis dibuat di `data/.master.key` bila kosong |
-| `DATABASE_URL` | *(SQLite lokal)* | Opsional; isi DSN PostgreSQL (mis. `postgresql+psycopg://...`) untuk deployment VPS |
-| `CORS_ORIGINS` | `http://localhost:3000,http://127.0.0.1:3000` | Origin frontend yang diizinkan |
-| `LLM_MODE` | `antigravity` | Pilihan: `antigravity` atau `openai_compatible` |
-| `GEMINI_API_KEY` | *(kosong)* | API key untuk mode `antigravity` |
-| `LLM_BASE_URL` / `LLM_API_KEY` / `LLM_MODEL` | `""` / `""` / `gemini-4-hydrogen` | Konfigurasi endpoint & model LLM |
-| `VAPID_PUBLIC_KEY` / `VAPID_PRIVATE_KEY` | *(auto-generate)* | Kunci Web Push VAPID; otomatis dibuat di `data/.vapid_keys.json` bila kosong |
-| `DREAMPSI_ENABLE_SCHEDULER` | `true` | Mengaktifkan pengingat malam terjadwal |
-| `DREAMPSI_TIMEZONE` | `Asia/Jakarta` | Zona waktu default pengguna |
+| `DREAMPSI_HOST`, `DREAMPSI_PORT` | `127.0.0.1`, `8000` | Alamat host dan port backend FastAPI |
+| `DREAMPSI_DATA_DIR` | `./data` (root proyek) | Direktori basis data SQLite, `.master.key`, dan `.vapid_keys.json` |
+| `DREAMPSI_MASTER_KEY` | Dibuat otomatis | Kunci `AES-256-GCM` (64 karakter hex atau 32 byte base64); dibuat otomatis di `data/.master.key` bila dikosongkan |
+| `DATABASE_URL` | SQLite lokal | Opsional; isi string koneksi PostgreSQL (misalnya `postgresql+psycopg://...`) untuk deployment server |
+| `CORS_ORIGINS` | `http://localhost:3000,http://127.0.0.1:3000` | Daftar origin frontend yang diizinkan |
+| `LLM_MODE` | `antigravity` | Mode penyedia LLM (`antigravity` atau `openai_compatible`) |
+| `GEMINI_API_KEY` | Kosong | Kunci API untuk mode `antigravity` |
+| `LLM_BASE_URL`, `LLM_API_KEY`, `LLM_MODEL` | `""`, `""`, `gemini-4-hydrogen` | Endpoint dasar, kunci API, dan nama model LLM |
+| `VAPID_PUBLIC_KEY`, `VAPID_PRIVATE_KEY` | Dibuat otomatis | Kunci Web Push VAPID; dibuat otomatis di `data/.vapid_keys.json` bila dikosongkan |
+| `DREAMPSI_ENABLE_SCHEDULER` | `true` | Mengaktifkan penjadwal pengingat malam harian |
+| `DREAMPSI_TIMEZONE` | `Asia/Jakarta` | Zona waktu bawaan pengguna |
 
-Pada sisi frontend (`apps/web`), Anda dapat mengatur `NEXT_PUBLIC_API_URL` (default: `http://localhost:8000`) bila backend dijalankan di host/port berbeda.
+Pada frontend (`apps/web`), variabel `NEXT_PUBLIC_API_URL` menentukan alamat backend tujuan dengan nilai bawaan `http://localhost:8000`.
 
----
+## Halaman aplikasi dan ringkasan API
 
-## Halaman Aplikasi & Ringkasan API
-
-### Rute Halaman Web (`apps/web`)
+### Rute halaman web
 
 | Rute | Fungsi |
 | :--- | :--- |
-| `/` dan `/checkin/tonight` | **Layar Utama (Bedtime / Sunlit Sanctuary):** pemilih 3 persona (Nirmala/Lara/Baskara), Kompas Emosi 4 kuadran, chat reflektif R-E-N, panel *Taruh di Rak Besok*, dan laci dasar ilmiah sesi |
-| `/insights` | **Peta Pola:** narasi mingguan, grafik kurva Bézier 7 hari, *Peta Pola Saya* (formulasi kasus kolaboratif), dan akordeon *Cermin Refleksi Mandiri* PHQ-9/GAD-7 |
-| `/science` | **Pustaka Buku Lipat 3D:** pembaca interaktif 38 rujukan ilmiah terkurasi + pencarian *live* NCBI PubMed |
-| `/settings` | **Pengaturan:** jadwal check-in malam, mode atmosfer, koneksi AI (`antigravity` / `openai_compatible`), pengingat Web Push/email, manajemen memori, ekspor data, dan hapus permanen UU PDP |
+| `/` dan `/checkin/tonight` | Layar utama (Bedtime dan Sunlit Sanctuary) berisi pemilih tiga persona, Kompas Emosi empat kuadran, ruang percakapan R-E-N, panel *Taruh di Rak Besok*, dan laci dasar ilmiah sesi |
+| `/insights` | Peta Pola berisi narasi mingguan, kurva Bézier tujuh hari, *Peta Pola Saya* (formulasi kasus kolaboratif), dan akordeon asesmen mandiri PHQ-9 serta GAD-7 |
+| `/science` | Pustaka Buku Lipat 3D untuk membaca 38 rujukan ilmiah terkurasi dan mencari artikel langsung di NCBI PubMed |
+| `/settings` | Pengaturan jadwal malam, mode atmosfer, koneksi AI (`antigravity` atau `openai_compatible`), notifikasi Web Push atau email, manajemen memori, ekspor data, dan hapus permanen UU PDP |
 
-### Ringkasan Endpoint Backend (`apps/api`)
+### Ringkasan endpoint backend
 
-Dokumentasi payload lengkap tersedia di [`docs/api-contract.md`](docs/api-contract.md).
+Spesifikasi skema dan payload lengkap terdokumentasi di [`docs/api-contract.md`](docs/api-contract.md).
 
-| Kelompok Endpoint | Kegunaan |
+| Kelompok endpoint | Kegunaan |
 | :--- | :--- |
 | `GET /api/health` | Status server, kesiapan LLM, jumlah referensi KB, dan status scheduler |
-| `GET` / `PUT /api/profile` | Profil lokal, consent UU PDP, jadwal check-in, persona, dan pengaturan LLM |
-| `GET /api/checkin/tonight`, `POST /api/checkin/quick`, `/api/checkin/offload` | Check-in cepat 30 detik, sapaan malam, *backoff* tanpa rasa bersalah, dan CRUD item *Rak Besok* |
-| `GET` / `POST /api/sessions`, `POST /api/chat`, `POST /api/sessions/{id}/close` | Manajemen sesi jurnal, chat melalui Safety Gate + LLM Router, serta ekstraksi memori/formulasi saat sesi ditutup |
-| `GET` / `PUT /api/formulation`, `GET` / `DELETE /api/memories` | *Peta Pola Saya* dan daftar memori episodik yang bisa ditinjau/dihapus pengguna |
-| `GET` / `POST /api/insights/weekly`, `GET` / `POST /api/assessments` | Tinjauan pola mingguan dan asesmen mandiri PHQ-9 / GAD-7 |
-| `GET /api/references`, `GET /api/references/search` | Katalog *Golden Evidence KB* dan pencarian *live* NCBI PubMed |
-| `GET /api/push/vapid-public-key`, `POST /api/push/subscribe`, `POST /api/push/test` | Pengaturan Web Push PWA ber-payload netral privasi |
-| `GET /api/privacy/export`, `DELETE /api/privacy/purge` | Ekspor data (`json` / `markdown`) dan penghapusan permanen seluruh data lokal |
+| `GET` dan `PUT /api/profile` | Profil lokal, persetujuan UU PDP, jadwal refleksi malam, persona, dan pengaturan LLM |
+| `GET /api/checkin/tonight`, `POST /api/checkin/quick`, `/api/checkin/offload` | Refleksi cepat 30 detik, sapaan malam, jeda pengingat otomatis, dan pengelolaan item Rak Besok |
+| `GET` dan `POST /api/sessions`, `POST /api/chat`, `POST /api/sessions/{id}/close` | Manajemen sesi jurnal, chat melalui Safety Gate dan Router LLM, serta ekstraksi memori saat sesi ditutup |
+| `GET` dan `PUT /api/formulation`, `GET` dan `DELETE /api/memories` | *Peta Pola Saya* dan daftar memori episodik yang dapat ditinjau atau dihapus pengguna |
+| `GET` dan `POST /api/insights/weekly`, `GET` dan `POST /api/assessments` | Tinjauan pola mingguan dan asesmen mandiri PHQ-9 serta GAD-7 |
+| `GET /api/references`, `GET /api/references/search` | Katalog Golden Evidence KB dan pencarian langsung NCBI PubMed |
+| `GET /api/push/vapid-public-key`, `POST /api/push/subscribe`, `POST /api/push/test` | Pengaturan Web Push PWA dengan muatan layar kunci netral privasi |
+| `GET /api/privacy/export`, `DELETE /api/privacy/purge` | Ekspor data (`json` atau `markdown`) dan penghapusan permanen seluruh data lokal |
 
----
-
-## Struktur Proyek & Dokumentasi Terkait
+## Struktur proyek dan dokumentasi
 
 ```text
 DreamAiPSi/
 ├── apps/
 │   ├── api/                        # Backend Python FastAPI
 │   │   ├── agents/                 # Companion R-E-N, Personas, Summarizer, Reviewer, Evidence Verifier
-│   │   ├── app/                    # Konfigurasi, SQLAlchemy models, routers REST, main lifespan
-│   │   ├── crypto/                 # Enkripsi AES-256-GCM + HKDF-SHA256
-│   │   ├── llm/                    # Router & adapter Antigravity SDK, OpenAI-compatible, fallback lokal
-│   │   ├── safety/                 # Safety Gate pre-screen C-SSRS & post-audit
-│   │   ├── scheduler/              # APScheduler malam & Web Push VAPID
-│   │   ├── tests/                  # Suite pytest (safety, privasi, persona, asesmen, workflow)
+│   │   ├── app/                    # Konfigurasi, model SQLAlchemy, router REST, lifespan
+│   │   ├── crypto/                 # Enkripsi AES-256-GCM dan HKDF-SHA256
+│   │   ├── llm/                    # Router serta adapter Antigravity SDK, OpenAI, dan fallback lokal
+│   │   ├── safety/                 # Safety Gate penyaringan awal C-SSRS dan audit keluaran
+│   │   ├── scheduler/              # APScheduler malam dan Web Push VAPID
+│   │   ├── tests/                  # Suite pytest (safety, privasi, persona, asesmen, alur kerja)
 │   │   ├── .env.example
 │   │   └── requirements.txt
-│   └── web/                        # Frontend Next.js + PWA
+│   └── web/                        # Frontend Next.js dan PWA
 │       ├── public/                 # Aset lukisan Siang/Malam, ikon PWA, service worker
-│       └── src/                    # App Router pages, komponen Sanctuary, Buku 3D, client API
+│       └── src/                    # Halaman App Router, komponen Sanctuary, Buku 3D, klien API
 ├── packages/
 │   └── clinical-kb/
 │       └── verified_references.json # 38 rujukan ilmiah psikologi terverifikasi
 ├── docs/
-│   ├── api-contract.md             # Kontrak endpoint REST frontend <-> backend
-│   ├── prd-ai-psikolog-pribadi.md  # PRD & landasan riset psikologi berbasis bukti
+│   ├── api-contract.md             # Kontrak endpoint REST frontend dan backend
+│   ├── prd-ai-psikolog-pribadi.md  # PRD dan landasan riset psikologi berbasis bukti
 │   ├── clinical-conversation-playbook.md # Playbook siklus percakapan R-E-N
-│   └── natural-voice-guide.md      # Panduan gaya bahasa natural anti-kaku
-├── data/                           # (Runtime-only, diabaikan Git) SQLite terenkripsi & kunci lokal
-├── PRODUCT.md                      # Ringkasan visi produk & interaksi inti
-├── DESIGN.md                       # Sistem desain "Botanical Crescent Sanctuary" (Siang & Malam)
-├── start-dreampsi.ps1              # Skrip peluncur 1-klik Windows
+│   └── natural-voice-guide.md      # Panduan gaya bahasa natural bahasa Indonesia
+├── data/                           # Direktori runtime (diabaikan Git): SQLite terenkripsi dan kunci lokal
+├── PRODUCT.md                      # Ringkasan visi produk dan interaksi inti
+├── DESIGN.md                       # Sistem desain Botanical Crescent Sanctuary (Siang dan Malam)
+├── start-dreampsi.ps1              # Skrip peluncur satu klik Windows
 └── README.md
 ```
 
-> **Catatan Kompatibilitas Database:** Pada runtime lokal tanpa `DATABASE_URL` khusus, backend menyimpan data di `data/dreampsi.db`, atau otomatis menggunakan `data/nania.db` apabila berkas riwayat lama tersebut sudah ada.
+Pada runtime lokal tanpa `DATABASE_URL` khusus, backend menyimpan data di `data/dreampsi.db`, atau otomatis menggunakan `data/nania.db` apabila berkas riwayat lama tersebut sudah tersedia.
 
-### Dokumen Pendukung
+### Dokumen pendukung
 
-- [`PRODUCT.md`](PRODUCT.md) — Tujuan produk, target pengguna, dan 5 interaksi khas DreamPsi
-- [`DESIGN.md`](DESIGN.md) — Token warna WCAG AA Siang/Malam, tipografi, arsitektur layar, dan sistem animasi
-- [`docs/api-contract.md`](docs/api-contract.md) — Spesifikasi lengkap skema JSON dan endpoint REST API
-- [`docs/prd-ai-psikolog-pribadi.md`](docs/prd-ai-psikolog-pribadi.md) — PRD & landasan riset psikologi klinis
-- [`docs/clinical-conversation-playbook.md`](docs/clinical-conversation-playbook.md) — Siklus percakapan R-E-N
-- [`docs/natural-voice-guide.md`](docs/natural-voice-guide.md) — Panduan gaya bahasa natural Bahasa Indonesia
+| Dokumen | Cakupan |
+| :--- | :--- |
+| [`PRODUCT.md`](PRODUCT.md) | Tujuan produk, target pengguna, dan interaksi inti DreamPsi |
+| [`DESIGN.md`](DESIGN.md) | Token warna WCAG AA Siang dan Malam, tipografi, arsitektur layar, serta sistem animasi |
+| [`docs/api-contract.md`](docs/api-contract.md) | Spesifikasi lengkap skema JSON dan endpoint REST API |
+| [`docs/prd-ai-psikolog-pribadi.md`](docs/prd-ai-psikolog-pribadi.md) | PRD dan landasan riset psikologi klinis |
+| [`docs/clinical-conversation-playbook.md`](docs/clinical-conversation-playbook.md) | Playbook siklus percakapan R-E-N |
+| [`docs/natural-voice-guide.md`](docs/natural-voice-guide.md) | Panduan gaya bahasa natural bahasa Indonesia |
 
----
+## Pengujian dan validasi
 
-## Pengujian & Validasi
-
-**Backend (`apps/api`):**
+Jalankan suite pengujian backend dari direktori `apps/api`:
 
 ```powershell
 Set-Location apps\api
 .\.venv\Scripts\python.exe -m pytest -v
 ```
 
-*(Di macOS/Linux gunakan `.venv/bin/python -m pytest -v`.)*
+Pada macOS atau Linux, ganti jalur interpreter menjadi `.venv/bin/python -m pytest -v`.
 
-**Frontend (`apps/web`):**
+Jalankan pemeriksaan tipe, lint, dan build frontend dari direktori `apps/web`:
 
 ```powershell
 Set-Location apps\web
