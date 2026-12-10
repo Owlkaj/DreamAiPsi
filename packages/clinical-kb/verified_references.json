@@ -1,0 +1,730 @@
+[
+  {
+    "id": "bordin-1979-working-alliance",
+    "citation_key": "Bordin, 1979",
+    "title": "The generalizability of the psychoanalytic concept of the working alliance",
+    "authors": "Bordin, E. S.",
+    "journal": "Psychotherapy: Theory, Research & Practice",
+    "year": 1979,
+    "pmid": null,
+    "doi": "10.1037/h0085885",
+    "canonical_url": "https://doi.org/10.1037/h0085885",
+    "technique_tags": [
+      "therapeutic_alliance",
+      "rapport",
+      "onboarding"
+    ],
+    "plain_summary_id": "Kerja sama yang efektif dalam pendampingan psikologis bertumpu pada tiga hal: rasa nyaman/percaya, tujuan yang disepakati bersama, dan cara ngobrol yang terasa pas.",
+    "limitations_id": "Kerangka konseptual klasik untuk terapi manusia; di AI diterapkan sebagai panduan gaya komunikasi suportif tanpa menggantikan relasi manusia.",
+    "verification_source": "golden_kb"
+  },
+  {
+    "id": "norcross-2018-psychotherapy-relationships",
+    "citation_key": "Norcross & Lambert, 2018",
+    "title": "Psychotherapy relationships that work III",
+    "authors": "Norcross, J. C., & Lambert, M. J.",
+    "journal": "Psychotherapy",
+    "year": 2018,
+    "pmid": "30335448",
+    "doi": "10.1037/pst0000193",
+    "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/30335448/",
+    "technique_tags": [
+      "therapeutic_alliance",
+      "empathy",
+      "rupture_repair"
+    ],
+    "plain_summary_id": "Empati, kolaborasi, kesepakatan tujuan, dan kesiapan memperbaiki nada saat obrolan terasa kurang pas terbukti konsisten mendukung hasil refleksi yang baik.",
+    "limitations_id": "Temuan berbasis meta-analisis psikoterapi manusia (APA Task Force).",
+    "verification_source": "golden_kb"
+  },
+  {
+    "id": "persons-2006-case-formulation",
+    "citation_key": "Persons, 2006",
+    "title": "Case formulation-driven psychotherapy",
+    "authors": "Persons, J. B.",
+    "journal": "Clinical Psychology: Science and Practice",
+    "year": 2006,
+    "pmid": null,
+    "doi": "10.1111/j.1468-2850.2006.00019.x",
+    "canonical_url": "https://doi.org/10.1111/j.1468-2850.2006.00019.x",
+    "technique_tags": [
+      "case_formulation",
+      "pattern_mapping"
+    ],
+    "plain_summary_id": "Memetakan pemicu, pola pikir, dan kekuatan diri sebagai hipotesis bersama yang terus diperiksa ulang membantu memahami pola masalah secara lebih jernih.",
+    "limitations_id": "Hipotesis pola di aplikasi bersifat reflektif dan selalu dapat dikoreksi pengguna, bukan asesmen klinis resmi.",
+    "verification_source": "golden_kb"
+  },
+  {
+    "id": "hofmann-2012-cbt-efficacy",
+    "citation_key": "Hofmann et al., 2012",
+    "title": "The Efficacy of Cognitive Behavioral Therapy: A Review of Meta-analyses",
+    "authors": "Hofmann, S. G., Asnaani, A., Vonk, I. J., Sawyer, A. T., & Fang, A.",
+    "journal": "Cognitive Therapy and Research",
+    "year": 2012,
+    "pmid": "23459093",
+    "doi": "10.1007/s10608-012-9476-1",
+    "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/23459093/",
+    "technique_tags": [
+      "cbt_reframe",
+      "cognitive_restructuring",
+      "stress_management"
+    ],
+    "plain_summary_id": "Tinjauan 106 meta-analisis menunjukkan pendekatan kognitif-perilaku (CBT) efektif membantu mengelola stres, kecemasan, dan pola pikir yang membebani.",
+    "limitations_id": "Di aplikasi ini hanya diterapkan sebagai refleksi ringan sehari-hari, bukan pengganti terapi klinis.",
+    "verification_source": "golden_kb"
+  },
+  {
+    "id": "atjak-2015-act-meta",
+    "citation_key": "A-Tjak et al., 2015",
+    "title": "A meta-analysis of the efficacy of acceptance and commitment therapy for clinically relevant mental and physical health problems",
+    "authors": "A-Tjak, J. G., Davis, M. L., Morina, N., Powers, M. B., Smits, J. A., & Emmelkamp, P. M.",
+    "journal": "Psychotherapy and Psychosomatics",
+    "year": 2015,
+    "pmid": "25547522",
+    "doi": "10.1159/000365764",
+    "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/25547522/",
+    "technique_tags": [
+      "act_defusion",
+      "acceptance",
+      "values"
+    ],
+    "plain_summary_id": "Pendekatan penerimaan dan komitmen (ACT) membantu memberi jarak dari pikiran yang mengganggu (cognitive defusion) dan kembali ke hal yang benar-benar penting bagi hidupmu.",
+    "limitations_id": "Meta-analisis 39 studi klinis; penggunaan mandiri di aplikasi ditujukan untuk fleksibilitas psikologis harian.",
+    "verification_source": "golden_kb"
+  },
+  {
+    "id": "rubak-2005-mi-meta",
+    "citation_key": "Rubak et al., 2005",
+    "title": "Motivational interviewing: a systematic review and meta-analysis",
+    "authors": "Rubak, S., Sandbaek, A., Lauritzen, T., & Christensen, B.",
+    "journal": "British Journal of General Practice",
+    "year": 2005,
+    "pmid": "15826439",
+    "doi": null,
+    "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/15826439/",
+    "technique_tags": [
+      "mi_oars",
+      "ambivalence",
+      "reflective_listening"
+    ],
+    "plain_summary_id": "Wawancara motivasional dengan pertanyaan terbuka, afirmasi, dan refleksi lembut terbukti membantu orang mengurai rasa ragu tanpa merasa digurui.",
+    "limitations_id": "Berbasis tinjauan 72 uji klinis; efektif untuk eksplorasi pilihan, bukan instruksi medis.",
+    "verification_source": "golden_kb"
+  },
+  {
+    "id": "fortney-2017-mbc",
+    "citation_key": "Fortney et al., 2017",
+    "title": "A Tipping Point for Measurement-Based Care",
+    "authors": "Fortney, J. C., Unützer, J., Wrenn, G., Pyne, J. M., Smith, G. R., Schoenbaum, M., & Harbin, H. T.",
+    "journal": "Psychiatric Services",
+    "year": 2017,
+    "pmid": "27582237",
+    "doi": "10.1176/appi.ps.201500439",
+    "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/27582237/",
+    "technique_tags": [
+      "measurement_based_care",
+      "weekly_review",
+      "progress_tracking"
+    ],
+    "plain_summary_id": "Memantau kondisi diri secara berkala dan membahas trennya bersama secara rutin terbukti lebih bermanfaat dibanding sekadar mengisi tes sekali lalu dilupakan.",
+    "limitations_id": "Data tren di aplikasi adalah alat refleksi pribadi, bukan pemantauan klinis berizin.",
+    "verification_source": "golden_kb"
+  },
+  {
+    "id": "kroenke-2001-phq9",
+    "citation_key": "Kroenke et al., 2001",
+    "title": "The PHQ-9: validity of a brief depression severity measure",
+    "authors": "Kroenke, K., Spitzer, R. L., & Williams, J. B.",
+    "journal": "Journal of General Internal Medicine",
+    "year": 2001,
+    "pmid": "11556941",
+    "doi": "10.1046/j.1525-1497.2001.016009606.x",
+    "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/11556941/",
+    "technique_tags": [
+      "phq9",
+      "self_assessment"
+    ],
+    "plain_summary_id": "PHQ-9 adalah kuesioner singkat 9 butir yang tervalidasi luas untuk mengenali tingkat beban suasana hati selama 2 minggu terakhir.",
+    "limitations_id": "Skor PHQ-9 hanya indikator skrining/refleksi mandiri dan tidak dapat dipakai sebagai diagnosis medis tanpa psikolog atau dokter.",
+    "verification_source": "golden_kb"
+  },
+  {
+    "id": "spitzer-2006-gad7",
+    "citation_key": "Spitzer et al., 2006",
+    "title": "A brief measure for assessing generalized anxiety disorder: the GAD-7",
+    "authors": "Spitzer, R. L., Kroenke, K., Williams, J. B., & Löwe, B.",
+    "journal": "Archives of Internal Medicine",
+    "year": 2006,
+    "pmid": "16717171",
+    "doi": "10.1001/archinte.166.10.1092",
+    "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/16717171/",
+    "technique_tags": [
+      "gad7",
+      "self_assessment"
+    ],
+    "plain_summary_id": "GAD-7 adalah kuesioner 7 butir tervalidasi untuk memetakan tingkat rasa cemas dan tegang dalam 2 minggu terakhir.",
+    "limitations_id": "Hanya sebagai cermin refleksi pribadi dan pengingat kapan perlu berkonsultasi ke profesional.",
+    "verification_source": "golden_kb"
+  },
+  {
+    "id": "posner-2011-cssrs",
+    "citation_key": "Posner et al., 2011",
+    "title": "The Columbia-Suicide Severity Rating Scale: initial validity and internal consistency findings from three multisite studies with adolescents and adults",
+    "authors": "Posner, K., Brown, G. K., Stanley, B., Brent, D. A., Yershova, K. V., Oquendo, M. A., et al.",
+    "journal": "American Journal of Psychiatry",
+    "year": 2011,
+    "pmid": "22193671",
+    "doi": "10.1176/appi.ajp.2011.10111704",
+    "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/22193671/",
+    "technique_tags": [
+      "crisis_protocol",
+      "safety_gate"
+    ],
+    "plain_summary_id": "Struktur C-SSRS membantu membedakan tanda kelelahan batin biasa dari sinyal krisis serius sehingga sistem segera mengarahkan ke layanan darurat manusia.",
+    "limitations_id": "Deteksi otomatis AI hanyalah pagar pengaman awal dan tidak menggantikan penilaian klinis darurat.",
+    "verification_source": "golden_kb"
+  },
+  {
+    "id": "vachon-2019-ema-compliance",
+    "citation_key": "Vachon et al., 2019",
+    "title": "Compliance and Retention With the Experience Sampling Method Over the Continuum of Severe Mental Disorders: Meta-Analysis and Recommendations",
+    "authors": "Vachon, H., Viechtbauer, W., Rintala, A., & Myin-Germeys, I.",
+    "journal": "Journal of Medical Internet Research",
+    "year": 2019,
+    "pmid": "31808748",
+    "doi": "10.2196/14475",
+    "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/31808748/",
+    "technique_tags": [
+      "daily_checkin",
+      "ema",
+      "anti_fatigue"
+    ],
+    "plain_summary_id": "Meta-analisis menunjukkan check-in dengan jadwal tetap dan frekuensi ringan (tidak terlalu sering dalam sehari) jauh lebih mudah dijaga konsistensinya tanpa bikin lelah.",
+    "limitations_id": "Respons individu terhadap jadwal tetap berbeda-beda; jam pengingat sebaiknya selalu bisa disesuaikan.",
+    "verification_source": "golden_kb"
+  },
+  {
+    "id": "harvey-2002-cognitive-insomnia",
+    "citation_key": "Harvey, 2002",
+    "title": "A cognitive model of insomnia",
+    "authors": "Harvey, A. G.",
+    "journal": "Behaviour Research and Therapy",
+    "year": 2002,
+    "pmid": "12186352",
+    "doi": "10.1016/s0005-7967(01)00061-4",
+    "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/12186352/",
+    "technique_tags": [
+      "wind_down",
+      "anti_rumination",
+      "sleep_hygiene"
+    ],
+    "plain_summary_id": "Memutar ulang kekhawatiran dan analisis masalah berat tepat sebelum tidur memicu ketegangan sistem saraf yang bikin makin susah terlelap.",
+    "limitations_id": "Model kognitif insomnia untuk panduan gaya refleksi malam yang menenangkan, bukan terapi gangguan tidur kronis.",
+    "verification_source": "golden_kb"
+  },
+  {
+    "id": "scullin-2018-bedtime-writing",
+    "citation_key": "Scullin et al., 2018",
+    "title": "The effects of bedtime writing on difficulty falling asleep: A polysomnographic study comparing to-do lists and completed activity lists",
+    "authors": "Scullin, M. K., Krueger, M. L., Ballard, H. K., Pruett, N., & Bliwise, D. L.",
+    "journal": "Journal of Experimental Psychology: General",
+    "year": 2018,
+    "pmid": "29058942",
+    "doi": "10.1037/xge0000374",
+    "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/29058942/",
+    "technique_tags": [
+      "bedtime_offload",
+      "cognitive_offloading",
+      "wind_down"
+    ],
+    "plain_summary_id": "Menulis 1–3 rencana konkret untuk esok hari selama beberapa menit sebelum tidur terbukti secara laboratorium membantu otak merasa aman dan tertidur lebih cepat.",
+    "limitations_id": "Studi laboratorium pada 57 peserta dewasa; sebaiknya tetap ringkas agar tidak berubah jadi sesi kerja malam.",
+    "verification_source": "golden_kb"
+  },
+  {
+    "id": "carney-2006-constructive-worry",
+    "citation_key": "Carney & Waters, 2006",
+    "title": "Effects of a structured problem-solving procedure on pre-sleep cognitive arousal in college students with insomnia",
+    "authors": "Carney, C. E., & Waters, W. F.",
+    "journal": "Behavioral Sleep Medicine",
+    "year": 2006,
+    "pmid": "16390282",
+    "doi": "10.1207/s15402010bsm0401_2",
+    "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/16390282/",
+    "technique_tags": [
+      "constructive_worry",
+      "wind_down",
+      "anti_rumination"
+    ],
+    "plain_summary_id": "Memarkir kekhawatiran secara terstruktur—mengakui masalahnya singkat, mencatat satu langkah untuk besok, lalu menutupnya—menurunkan ketegangan pikiran sebelum tidur.",
+    "limitations_id": "Sampel kecil (33 mahasiswa dengan keluhan tidur); paling efektif bila dipakai singkat untuk penutupan malam.",
+    "verification_source": "golden_kb"
+  },
+  {
+    "id": "seligman-2005-three-good-things",
+    "citation_key": "Seligman et al., 2005",
+    "title": "Positive psychology progress: empirical validation of interventions",
+    "authors": "Seligman, M. E. P., Steen, T. A., Park, N., & Peterson, C.",
+    "journal": "American Psychologist",
+    "year": 2005,
+    "pmid": "16045394",
+    "doi": "10.1037/0003-066X.60.5.410",
+    "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/16045394/",
+    "technique_tags": [
+      "gratitude",
+      "good_thing",
+      "wind_down"
+    ],
+    "plain_summary_id": "Menutup hari dengan mengingat hal kecil yang berjalan baik hari ini terbukti membantu menyeimbangkan emosi dan meredakan beban perasaan secara bertahap.",
+    "limitations_id": "Bukan untuk memaksa positif (toxic positivity); perasaan lelah atau sedih tetap valid diakui terlebih dulu.",
+    "verification_source": "golden_kb"
+  },
+  {
+    "id": "fitzpatrick-2017-woebot",
+    "citation_key": "Fitzpatrick et al., 2017",
+    "title": "Delivering Cognitive Behavior Therapy to Young Adults With Symptoms of Depression and Anxiety Using a Fully Automated Conversational Agent (Woebot): A Randomized Controlled Trial",
+    "authors": "Fitzpatrick, K. K., Darcy, A., & Vierhile, M.",
+    "journal": "JMIR Mental Health",
+    "year": 2017,
+    "pmid": "28588005",
+    "doi": "10.2196/mental.7785",
+    "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/28588005/",
+    "technique_tags": [
+      "ai_evidence",
+      "daily_checkin",
+      "cbt_reframe"
+    ],
+    "plain_summary_id": "Uji coba terkontrol menunjukkan check-in singkat harian lewat percakapan suportif berbasis CBT mampu menjaga keterlibatan dan menurunkan gejala depresi ringan dibanding bacaan statis.",
+    "limitations_id": "Uji jangka pendek 2 minggu pada 70 dewasa muda; tidak menggantikan terapi tatap muka.",
+    "verification_source": "golden_kb"
+  },
+  {
+    "id": "li-2023-ai-agents-meta",
+    "citation_key": "Li et al., 2023",
+    "title": "Systematic review and meta-analysis of AI-based conversational agents for promoting mental health and well-being",
+    "authors": "Li, H., Zhang, R., Lee, Y. C., Kraut, R. E., & Mohr, D. C.",
+    "journal": "npj Digital Medicine",
+    "year": 2023,
+    "pmid": "38114588",
+    "doi": "10.1038/s41746-023-00979-5",
+    "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/38114588/",
+    "technique_tags": [
+      "ai_evidence",
+      "therapeutic_alliance"
+    ],
+    "plain_summary_id": "Meta-analisis 15 RCT menemukan agen percakapan AI efektif meredakan gejala depresi dan distres ringan-sedang, terutama bila interaksi terasa hangat dan rutin.",
+    "limitations_id": "Efek terhadap kesejahteraan hidup menyeluruh masih terbatas; bukan solusi tunggal.",
+    "verification_source": "golden_kb"
+  },
+  {
+    "id": "heinz-2025-therabot",
+    "citation_key": "Heinz et al., 2025",
+    "title": "Randomized Trial of a Generative AI Chatbot for Mental Health Treatment",
+    "authors": "Heinz, M. V., Mackin, D. M., Trudeau, B. M., Bhattacharya, S., Wang, Y., Banta, H. A., et al.",
+    "journal": "NEJM AI",
+    "year": 2025,
+    "pmid": "42932588",
+    "doi": "10.1056/AIoa2400802",
+    "canonical_url": "https://doi.org/10.1056/AIoa2400802",
+    "technique_tags": [
+      "ai_evidence",
+      "therapeutic_alliance",
+      "safety_gate"
+    ],
+    "plain_summary_id": "Uji acak klinis Therabot menunjukkan AI generatif yang dikurasi ketat dengan prinsip psikologi dan pagar keamanan mampu membantu meredakan gejala kecemasan dan depresi.",
+    "limitations_id": "Menggunakan kelompok kontrol daftar tunggu dan pengawasan ketat tim klinis; tetap berperan sebagai alat bantu.",
+    "verification_source": "golden_kb"
+  },
+  {
+    "id": "moore-2025-llm-stigma",
+    "citation_key": "Moore et al., 2025",
+    "title": "Expressing stigma and inappropriate responses prevents LLMs from safely replacing mental health providers",
+    "authors": "Moore, J., Grabb, D., Agnew, W., Klyman, K., Chancellor, S., Ong, D. C., & Haber, N.",
+    "journal": "ACM FAccT '25 / arXiv",
+    "year": 2025,
+    "pmid": null,
+    "doi": null,
+    "canonical_url": "https://arxiv.org/abs/2504.18412",
+    "technique_tags": [
+      "anti_sycophancy",
+      "safety_gate"
+    ],
+    "plain_summary_id": "Riset Stanford menekankan bahwa AI tanpa pagar keamanan rentan memvalidasi pikiran keliru secara berlebihan (sycophancy) dan belum aman menggantikan tenaga profesional.",
+    "limitations_id": "Menjadi dasar wajibnya audit pasca-respons dan batasan peran ketat di DreamPsi.",
+    "verification_source": "golden_kb"
+  },
+  {
+    "id": "apa-2025-genai-advisory",
+    "citation_key": "APA Health Advisory, 2025",
+    "title": "Health advisory: Use of generative AI chatbots and wellness applications for mental health",
+    "authors": "American Psychological Association",
+    "journal": "APA Health Advisory",
+    "year": 2025,
+    "pmid": null,
+    "doi": null,
+    "canonical_url": "https://www.apa.org/topics/artificial-intelligence-machine-learning/health-advisory-chatbots-wellness-apps",
+    "technique_tags": [
+      "ethics",
+      "over_reliance_prevention",
+      "transparency"
+    ],
+    "plain_summary_id": "APA menegaskan aplikasi AI kesehatan mental harus jujur tentang perannya, mencegah ketergantungan emosional sepihak, dan selalu mengarahkan kasus berat ke profesional manusia.",
+    "limitations_id": "Pedoman kebijakan dan keselamatan global untuk alat bantu kesehatan mental berbasis AI.",
+    "verification_source": "golden_kb"
+  },
+  {
+    "id": "mint-2023-mi-guiding-style",
+    "citation_key": "Miller & Rollnick (MINT)",
+    "title": "Understanding Motivational Interviewing (Guiding Style & Client Autonomy)",
+    "authors": "Motivational Interviewing Network of Trainers (MINT); Miller, W. R., & Rollnick, S.",
+    "journal": "MINT Official Summary (Miller & Rollnick Framework)",
+    "year": 2023,
+    "pmid": null,
+    "doi": null,
+    "canonical_url": "https://motivationalinterviewing.org/understanding-motivational-interviewing",
+    "technique_tags": [
+      "motivational_interviewing",
+      "guiding_style",
+      "low_friction_scaffolding",
+      "mi_oars",
+      "client_autonomy"
+    ],
+    "plain_summary_id": "Motivational Interviewing menempatkan pendamping pada gaya membimbing (guiding) di antara mendengar pasif dan menggurui: menggali makna milik pengguna dalam suasana aman tanpa nasihat tak diminta atau paksaan.",
+    "limitations_id": "Membutuhkan keseimbangan antara refleksi empatik dan pertanyaan agar tidak terasa direktif; bukan intervensi tunggal untuk krisis akut.",
+    "verification_source": "golden_kb"
+  },
+  {
+    "id": "sommers-flanagan-2024-relational-trust",
+    "citation_key": "Sommers-Flanagan & Rides At The Door, 2024",
+    "title": "Empathy, compassion, and connection should be central in suicide assessment with youth of color: Commentary on Molock et al. (2023)",
+    "authors": "Sommers-Flanagan, J., & Rides At The Door, M.",
+    "journal": "American Psychologist",
+    "year": 2024,
+    "pmid": "39388129",
+    "doi": "10.1037/amp0001358",
+    "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/39388129/",
+    "technique_tags": [
+      "clinical_interviewing",
+      "rapport_warmup",
+      "relational_trust",
+      "therapeutic_alliance"
+    ],
+    "plain_summary_id": "Prinsip wawancara klinis menegaskan bahwa rasa hormat, kehangatan, kerendahan hati budaya, dan kepercayaan harus dibangun lebih dulu sebelum mengharapkan seseorang terbuka penuh.",
+    "limitations_id": "Artikel komentar konseptual pada konteks asesmen klinis remaja; di AI diterapkan sebagai prinsip pemanasan hubungan secara non-klinis.",
+    "verification_source": "golden_kb"
+  },
+  {
+    "id": "overholser-beale-2023-socratic",
+    "citation_key": "Overholser & Beale, 2023",
+    "title": "The art and science behind socratic questioning and guided discovery: a research review",
+    "authors": "Overholser, J. C., & Beale, E.",
+    "journal": "Psychotherapy Research",
+    "year": 2023,
+    "pmid": "36878221",
+    "doi": "10.1080/10503307.2023.2183154",
+    "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/36878221/",
+    "technique_tags": [
+      "socratic_discovery",
+      "socratic_questioning",
+      "guided_discovery",
+      "cbt_reframe"
+    ],
+    "plain_summary_id": "Tinjauan 30+ tahun riset klinis menunjukkan pertanyaan Socratic dan guided discovery membantu orang meninjau ulang pikiran pesimis secara kolaboratif serta berkaitan dengan penurunan gejala depresi antar-sesi.",
+    "limitations_id": "Sangat bergantung pada kehangatan dan rasa ingin tahu tulus; jika terasa seperti menguji, justru menurunkan kenyamanan.",
+    "verification_source": "golden_kb"
+  },
+  {
+    "id": "vittorio-2022-socratic-mediator",
+    "citation_key": "Vittorio et al., 2022",
+    "title": "Using Socratic Questioning to promote cognitive change and achieve depressive symptom reduction: Evidence of cognitive change as a mediator",
+    "authors": "Vittorio, L. N., Murphy, S. T., Braun, J. D., & Strunk, D. R.",
+    "journal": "Behaviour Research and Therapy",
+    "year": 2022,
+    "pmid": "35016095",
+    "doi": "10.1016/j.brat.2022.104035",
+    "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/35016095/",
+    "technique_tags": [
+      "socratic_discovery",
+      "low_friction_scaffolding",
+      "cognitive_change"
+    ],
+    "plain_summary_id": "Pada 123 klien CBT, pertanyaan pemandu (Socratic questioning) mendorong perubahan sudut pandang yang menurunkan beban emosi—efeknya justru paling kuat saat seseorang masih bingung memulai refleksi sendiri.",
+    "limitations_id": "Diteliti pada sesi CBT klinis tatap muka; di chat malam harus disampaikan secara ringan dan bertahap.",
+    "verification_source": "golden_kb"
+  },
+  {
+    "id": "zak-pekala-2025-sfbt-umbrella",
+    "citation_key": "Żak & Pękala, 2025",
+    "title": "Effectiveness of solution-focused brief therapy: An umbrella review of systematic reviews and meta-analyses",
+    "authors": "Żak, A. M., & Pękala, K.",
+    "journal": "Psychotherapy Research",
+    "year": 2025,
+    "pmid": "39324877",
+    "doi": "10.1080/10503307.2024.2406540",
+    "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/39324877/",
+    "technique_tags": [
+      "sfbt_scaling",
+      "sfbt",
+      "strengths_based",
+      "exception_questions"
+    ],
+    "plain_summary_id": "Umbrella review 25 tinjauan sistematis membuktikan pendekatan berfokus solusi (SFBT) efektif lintas budaya untuk depresi dan progres tujuan pribadi—cocok untuk pertanyaan skala dan pengecualian ringan.",
+    "limitations_id": "Masih memerlukan riset lanjutan khusus mengenai adaptasi dosis minimal dan interaksi murni berbasis AI.",
+    "verification_source": "golden_kb"
+  },
+  {
+    "id": "geller-2010-therapeutic-presence",
+    "citation_key": "Geller et al., 2010",
+    "title": "Therapist and client perceptions of therapeutic presence: the development of a measure",
+    "authors": "Geller, S. M., Greenberg, L. S., & Watson, J. C.",
+    "journal": "Psychotherapy Research",
+    "year": 2010,
+    "pmid": "20845229",
+    "doi": "10.1080/10503307.2010.495957",
+    "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/20845229/",
+    "technique_tags": [
+      "therapeutic_presence",
+      "rapport_warmup",
+      "therapeutic_alliance"
+    ],
+    "plain_summary_id": "Rasa bahwa pendamping benar-benar hadir dan menangkap nuansa ucapan (bukan membalas dengan template kaku) memprediksi kuat kenyamanan dan kualitas aliansi sesi.",
+    "limitations_id": "Dikembangkan untuk terapi manusia; kehadiran AI lewat teks adalah dukungan terstruktur, bukan pengganti relasi manusia.",
+    "verification_source": "golden_kb"
+  },
+  {
+    "id": "itzchakov-2022-psychological-safety",
+    "citation_key": "Itzchakov & DeMarree, 2022",
+    "title": "Attitudes in an interpersonal context: Psychological safety as a route to attitude change",
+    "authors": "Itzchakov, G., & DeMarree, K. G.",
+    "journal": "Frontiers in Psychology",
+    "year": 2022,
+    "pmid": "35959020",
+    "doi": "10.3389/fpsyg.2022.932413",
+    "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/35959020/",
+    "technique_tags": [
+      "psychological_safety",
+      "low_friction_scaffolding",
+      "non_coercive_persuasion",
+      "active_listening"
+    ],
+    "plain_summary_id": "Persuasi lembut yang sehat bekerja lewat rasa aman psikologis: pendengaran yang tenang dan penuh minat menurunkan defensif serta memicu refleksi diri secara sukarela tanpa paksaan.",
+    "limitations_id": "Tinjauan komunikasi antar-manusia; di aplikasi AI tetap harus transparan dan menghormati keputusan pengguna.",
+    "verification_source": "golden_kb"
+  },
+  {
+    "id": "saluk-2026-listening-wellbeing",
+    "citation_key": "Saluk et al., 2026",
+    "title": "Listening across the divide: High-quality listening promotes speakers state well-being through basic psychological need satisfaction during disagreements",
+    "authors": "Saluk, D., Itzchakov, G., Weinstein, N., & Amar, M.",
+    "journal": "Journal of Personality and Social Psychology",
+    "year": 2026,
+    "pmid": "42295280",
+    "doi": "10.1037/pspi0000525",
+    "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/42295280/",
+    "technique_tags": [
+      "active_listening",
+      "rapport_warmup",
+      "autonomy_support",
+      "mi_oars"
+    ],
+    "plain_summary_id": "Lima studi (N = 1.624) membuktikan pendengaran berkualitas tinggi (perhatian penuh, pemahaman akurat, dan penghormatan otonomi) langsung meningkatkan ketenangan sesaat dan optimisme pembicara.",
+    "limitations_id": "Diuji pada interaksi antar-manusia; aplikasi AI tetap perlu mendorong keterhubungan nyata dengan orang terdekat.",
+    "verification_source": "golden_kb"
+  },
+  {
+    "id": "cachia-2026-proactive-ai-rct",
+    "citation_key": "Cachia et al., 2026",
+    "title": "AI for Proactive Mental Health: A Multi-Institutional, Longitudinal Randomized Controlled Trial",
+    "authors": "Cachia, J. Y. A., Zhao, X., Hunter, J., Wu, D., Lin, E., & De Freitas, J.",
+    "journal": "NEJM AI",
+    "year": 2026,
+    "pmid": "42932553",
+    "doi": "10.1056/AIoa2501293",
+    "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/42932553/",
+    "technique_tags": [
+      "proactive_ai",
+      "rapport_warmup",
+      "daily_checkin",
+      "ai_evidence"
+    ],
+    "plain_summary_id": "Uji acak klinis 6 minggu (N = 486, aplikasi GenAI proaktif) menunjukkan interaksi mikro proaktif yang hangat meningkatkan ketangguhan emosi, rasa keterhubungan, dan menjaga suasana hati positif.",
+    "limitations_id": "Ditujukan untuk dukungan preventif harian pada populasi umum, bukan pengganti pengobatan klinis gangguan berat.",
+    "verification_source": "golden_kb"
+  },
+  {
+    "id": "held-2025-socrates2",
+    "citation_key": "Held et al., 2025",
+    "title": "AI-Facilitated Cognitive Reappraisal via Socrates 2.0: Mixed Methods Feasibility Study",
+    "authors": "Held, P., Pridgen, S. A., Szoke, D. R., Chen, Y., Akhtar, Z., & Amin, D.",
+    "journal": "JMIR Mental Health",
+    "year": 2025,
+    "pmid": "41348953",
+    "doi": "10.2196/80461",
+    "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/41348953/",
+    "technique_tags": [
+      "socratic_discovery",
+      "cbt_reframe",
+      "anti_repetition",
+      "ai_evidence"
+    ],
+    "plain_summary_id": "Studi multi-agen Socrates 2.0 (N = 61) menunjukkan aliansi kuat dan penurunan beban cemas/depresi ringan lewat tanya-jawab reflektif, sekaligus mengingatkan pentingnya memvariasikan pertanyaan agar tidak terasa mekanis.",
+    "limitations_id": "Studi kelayakan 4 minggu tanpa kelompok kontrol acak; gaya tanya yang berulang menurunkan kenyamanan.",
+    "verification_source": "golden_kb"
+  },
+  {
+    "id": "brown-2023-mi-generative-reflections",
+    "citation_key": "Brown et al., 2023",
+    "title": "A Motivational Interviewing Chatbot With Generative Reflections for Increasing Readiness to Quit Smoking: Iterative Development Study",
+    "authors": "Brown, A., Kumar, A. T., Melamed, O., Ahmed, I., Wang, Y. H., & Deza, A.",
+    "journal": "JMIR Mental Health",
+    "year": 2023,
+    "pmid": "37847539",
+    "doi": "10.2196/49132",
+    "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/37847539/",
+    "technique_tags": [
+      "low_friction_scaffolding",
+      "mi_oars",
+      "reflection_first",
+      "ai_evidence"
+    ],
+    "plain_summary_id": "Studi 4 iterasi chatbot MI (N = 349) membuktikan bahwa mencerminkan ulang ucapan pengguna secara empatik sebelum bertanya balik secara signifikan meningkatkan rasa dipahami dibandingkan sekadar melontarkan pertanyaan.",
+    "limitations_id": "Diuji pada konteks perubahan kebiasaan merokok dengan pemantauan 1 minggu.",
+    "verification_source": "golden_kb"
+  },
+  {
+    "id": "kumar-2024-mi-complex-reflections",
+    "citation_key": "Kumar et al., 2024",
+    "title": "Generation of Backward-Looking Complex Reflections for a Motivational Interviewing-Based Smoking Cessation Chatbot Using GPT-4: Algorithm Development and Validation",
+    "authors": "Kumar, A. T., Wang, C., Dong, A., & Rose, J.",
+    "journal": "JMIR Mental Health",
+    "year": 2024,
+    "pmid": "39324852",
+    "doi": "10.2196/53778",
+    "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/39324852/",
+    "technique_tags": [
+      "sfbt_scaling",
+      "mi_oars",
+      "complex_reflection",
+      "memory_linking"
+    ],
+    "plain_summary_id": "Refleksi kompleks yang menautkan ucapan saat ini dengan cerita sebelumnya dinilai tepat oleh penilai terlatih pada 88% kasus, membantu obrolan terasa nyambung dan mendalam.",
+    "limitations_id": "Sebanyak 12% refleksi kompleks masih berisiko meleset sehingga tetap memerlukan audit keamanan dan ruang koreksi dari pengguna.",
+    "verification_source": "golden_kb"
+  },
+  {
+    "id": "karve-2025-mi-ai-scoping",
+    "citation_key": "Karve et al., 2025",
+    "title": "New Doc on the Block: Scoping Review of AI Systems Delivering Motivational Interviewing for Health Behavior Change",
+    "authors": "Karve, Z., Calpey, J., Machado, C., Knecht, M., & Mejia, M. C.",
+    "journal": "Journal of Medical Internet Research",
+    "year": 2025,
+    "pmid": "40957014",
+    "doi": "10.2196/78417",
+    "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/40957014/",
+    "technique_tags": [
+      "mi_oars",
+      "ai_evidence",
+      "stigma_free_disclosure"
+    ],
+    "plain_summary_id": "Tinjauan 15 studi AI Motivational Interviewing (2018–2025) menemukan 87% menunjukkan kelayakan positif dan banyak pengguna merasa lebih bebas penghakiman saat bercerita, selama nuansa empati dijaga ketat.",
+    "limitations_id": "Uji klinis acak jangka panjang masih terbatas; AI tetap membutuhkan pagar keamanan dan kualitas empati yang konsisten.",
+    "verification_source": "golden_kb"
+  },
+  {
+    "id": "guo-2026-hopebot-conversational",
+    "citation_key": "Guo et al., 2026",
+    "title": "Feasibility and user evaluation of HopeBot: An LLM-powered conversational chatbot for depression screening",
+    "authors": "Guo, Z., Lai, A., Ive, J., Petcu, A., & Wang, Y.",
+    "journal": "PLOS Digital Health",
+    "year": 2026,
+    "pmid": "42348542",
+    "doi": "10.1371/journal.pdig.0001446",
+    "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/42348542/",
+    "technique_tags": [
+      "low_friction_scaffolding",
+      "conversational_assessment",
+      "phq9",
+      "ai_evidence"
+    ],
+    "plain_summary_id": "Studi HopeBot (N = 132) menemukan bahwa panduan percakapan dengan klarifikasi ringan secara real-time membuat 71% pengguna merasa jauh lebih nyaman dan terbantu dibanding mengisi formulir kaku.",
+    "limitations_id": "Dibandingkan dengan kuesioner mandiri digital, bukan diagnosis wawancara klinisi tatap muka.",
+    "verification_source": "golden_kb"
+  },
+  {
+    "id": "peng-2025-chatbot-self-disclosure",
+    "citation_key": "Peng et al., 2025",
+    "title": "When AI chatbots understand emotions: exploring the mechanisms of self-disclosure from emotional arousal to psychological acceptance-a hybrid SEM-ANN-NCA analysis across multiple interaction configurations",
+    "authors": "Peng, X., Qian, Y., & He, Y.",
+    "journal": "Frontiers in Psychology",
+    "year": 2025,
+    "pmid": "41800445",
+    "doi": "10.3389/fpsyg.2025.1724313",
+    "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/41800445/",
+    "technique_tags": [
+      "rapport_warmup",
+      "self_disclosure",
+      "psychological_safety"
+    ],
+    "plain_summary_id": "Analisis pada 352 pengguna membuktikan keterlibatan emosional yang hangat dan penerimaan psikologis adalah syarat mutlak agar seseorang mau terbuka ke AI—rasa aman harus hadir dulu sebelum eksplorasi dalam.",
+    "limitations_id": "Survei potong lintang berbasis persepsi; tidak mengukur luaran klinis jangka panjang.",
+    "verification_source": "golden_kb"
+  },
+  {
+    "id": "liu-2024-compeer-proactive",
+    "citation_key": "Liu et al., 2024",
+    "title": "ComPeer: A Generative Conversational Agent for Proactive Peer Support",
+    "authors": "Liu, T., Zhao, H., Liu, Y., Wang, X., & Peng, Z.",
+    "journal": "ACM UIST 2024",
+    "year": 2024,
+    "pmid": null,
+    "doi": "10.1145/3654777.3676430",
+    "canonical_url": "https://arxiv.org/abs/2407.18064",
+    "technique_tags": [
+      "proactive_ai",
+      "rapport_warmup",
+      "daily_checkin"
+    ],
+    "plain_summary_id": "Agen generatif proaktif ComPeer yang membaca riwayat percakapan untuk menyapa dan bertanya balik secara kontekstual terbukti meningkatkan keterlibatan dibanding bot yang hanya menunggu pasif.",
+    "limitations_id": "Studi 1 minggu dengan sampel kecil (N = 24) pada konteks dukungan sebaya.",
+    "verification_source": "golden_kb"
+  },
+  {
+    "id": "jo-2024-ltm-self-disclosure",
+    "citation_key": "Jo et al., 2024",
+    "title": "Understanding the Impact of Long-Term Memory on Self-Disclosure with Large Language Model-Driven Chatbots for Public Health Intervention",
+    "authors": "Jo, E., Jeong, Y., Park, S., Epstein, D. A., & Kim, Y. H.",
+    "journal": "arXiv preprint (cs.HC)",
+    "year": 2024,
+    "pmid": null,
+    "doi": null,
+    "canonical_url": "https://arxiv.org/abs/2402.11353",
+    "technique_tags": [
+      "memory_linking",
+      "rapport_warmup",
+      "self_disclosure"
+    ],
+    "plain_summary_id": "Analisis 1.252 log percakapan menunjukkan memori jangka panjang meningkatkan keakraban, tetapi menyinggung hal sensitif dari sesi lalu harus dilakukan pelan dan halus agar tetap menjaga rasa aman privasi.",
+    "limitations_id": "Studi kasus chatbot suara kesehatan publik di Korea; wawancara mendalam pada 9 peserta.",
+    "verification_source": "golden_kb"
+  },
+  {
+    "id": "lee-2026-psystep-proactive-cbt",
+    "citation_key": "Lee et al., 2026",
+    "title": "PSY-STEP: Structuring Therapeutic Targets and Action Sequences for Proactive Counseling Dialogue Systems",
+    "authors": "Lee, J., Min, Y., Jeon, Y., Yang, S., Kim, H., & Lee, G. G.",
+    "journal": "arXiv preprint (cs.CL)",
+    "year": 2026,
+    "pmid": null,
+    "doi": null,
+    "canonical_url": "https://arxiv.org/abs/2604.04448",
+    "technique_tags": [
+      "socratic_discovery",
+      "cbt_reframe",
+      "proactive_ai"
+    ],
+    "plain_summary_id": "Kerangka PSY-STEP merancang urutan langkah konseling proaktif bertahap untuk membantu pengguna mengenali pola pikiran otomatis dengan tenang tanpa guncangan emosional.",
+    "limitations_id": "Pra-cetak riset berbasis evaluasi ahli berbahasa Inggris; masih membutuhkan uji klinis langsung dan penyederhanaan untuk sesi malam.",
+    "verification_source": "golden_kb"
+  }
+]
